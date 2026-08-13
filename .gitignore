@@ -1,0 +1,28 @@
+# secrets
+.env
+
+# venv
+.venv/
+venv/
+
+# python
+__pycache__/
+*.pyc
+
+# generated artifacts (calibration, maps, logs, captures, printable tags)
+camera.npz
+tag_map.json
+waypoints.json
+sightings.jsonl
+sessions/
+caps/
+tags/
+map_lab/
+map_archive/
+*.mp4
+*.jpg
+*.png
+!docs/*.png
+
+# os
+.DS_Store

@@ -1,0 +1,12 @@
+# RoboPatrol — tag-anchored navigation for the Waveshare UGV Beast via Cyberwave.
+# Python 3.11 (torch/av wheels). Create the venv and install:
+#   python3.11 -m venv .venv && ./.venv/bin/pip install -r requirements.txt
+
+cyberwave>=0.6            # robot platform SDK (twin, telemetry, camera, motion)
+opencv-python>=4.9        # vision, calibration, video, UI
+numpy>=1.26
+pupil-apriltags>=1.0.4.post11   # tag36h11 detection + pose
+python-dotenv>=1.0        # .env loading
+aiortc>=1.15              # live WebRTC camera stream (low-latency frames)
+av>=12                    # WebRTC/video decode backend for aiortc
+requests>=2.31
