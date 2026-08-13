@@ -9,6 +9,8 @@ Tags act as fixed reference points. The rover builds a globally-consistent map o
 them (pose-graph optimization), figures out where it is by resection, and navigates
 point-to-point.
 
+📺 **[Watch the demo on YouTube](https://www.youtube.com/watch?v=YSMIix4m89A)**
+
 ---
 
 ## What it does (pipeline)
